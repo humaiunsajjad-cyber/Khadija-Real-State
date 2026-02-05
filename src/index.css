@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans text-primary antialiased bg-gray-50;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-secondary px-6 py-2 rounded-sm border border-secondary hover:bg-secondary hover:text-primary transition-all duration-300 font-semibold uppercase tracking-wider;
+  }
+  .btn-outline {
+    @apply bg-transparent text-primary px-6 py-2 rounded-sm border border-primary hover:bg-primary hover:text-white transition-all duration-300 font-semibold uppercase tracking-wider;
+  }
+}
